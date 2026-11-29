@@ -1,6 +1,4 @@
-or 
-suna d
-de
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -185,12 +183,15 @@ de
         <p>Built for CI/CD Learning and Automation</p>
     </footer>
 
+    <!-- INTENTIONALLY VULNERABLE CODE FOR SONARQUBE TESTING -->
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const status = document.getElementById("status");
 
-            if (status) {
-                status.textContent = "Application Status: Running Successfully";
+            const userInput = new URLSearchParams(window.location.search).get("name");
+
+            if (status && userInput) {
+                status.innerHTML = "Application Status: " + userInput;
             }
         });
     </script>
