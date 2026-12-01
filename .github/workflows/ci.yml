@@ -1,0 +1,36 @@
+name: First CI Pipeline
+
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  first-ci:
+    name: First CI Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Show Runner Information
+        run: |
+          echo "Hello from GitHub Actions Runner"
+          echo "Runner hostname:"
+          hostname
+          echo "Current directory:"
+          pwd
+
+      - name: Verify Website Files
+        run: |
+          ls -la
+          test -f index.html
+
+      - name: CI Success
+        run: |
+          echo "index.html exists"
+          echo "First CI pipeline completed successfully"
