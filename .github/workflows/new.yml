@@ -1,0 +1,18 @@
+name: pm
+on:
+ workflow_dispatch:
+
+
+jobs:
+    pmpm:
+        name: pmpmjobhaiye
+        runs-on: ubuntu-latest
+        steps:
+            - name: first
+              run: echo "start hogya first step"
+    pmpm2:
+        name: pmpm2jobhaiye
+        runs-on: ubuntu-latest
+        steps:
+            - name: second
+              run: echo "start hogya second step"
