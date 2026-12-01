@@ -1,0 +1,21 @@
+name: www
+    on:
+        workflow_dispatch:
+jobs:
+    name: wqwq
+    needs: wqwq2
+    runs-on: ubuntu
+    steps:
+    - name: ijk
+      run: echo "test"
+    - name: kkk
+      run: echo "test2"
+    - name: ppp
+      run: echo "tets3"
+    name2: wqwq2
+    runs-on: ubuntu-latest
+    steps:
+        - name: chalo
+          run: echo "chalo kro"
+        - name: titu
+          run: echo "dekhlo pehle job2wqwq22 chal ri jai"
