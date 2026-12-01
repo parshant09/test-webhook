@@ -34,3 +34,7 @@ jobs:
         run: |
           echo "index.html exists"
           echo "First CI pipeline completed successfully"
+      - name: PRINT 
+        run: |
+          echo "DONEDONE" > NEW.yaml
+          cat NEW.YAML
