@@ -37,4 +37,4 @@ jobs:
       - name: PRINT 
         run: |
           echo "DONEDONE" > NEW.yaml
-          cat NEW.YAML
+          cat NEW.yaml
